@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "gemini-app": {
+      "command": "node",
+      "args": [
+        "/Users/firehs/Desktop/黄盛/google one/审查项目/gemini-app-mcp/src/server.mjs"
+      ],
+      "env": {
+        "GEMINI_CDP_URL": "http://127.0.0.1:9222",
+        "GEMINI_AUTO_LAUNCH_CHROME": "true"
+      }
+    }
+  }
+}

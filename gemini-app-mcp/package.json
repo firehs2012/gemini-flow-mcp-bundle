@@ -1,0 +1,17 @@
+{
+  "name": "gemini-app-mcp",
+  "version": "1.0.0",
+  "description": "Local stdio MCP server connecting Antigravity to a logged-in Chrome Gemini Web App over loopback CDP.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "gemini-app-mcp": "./src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

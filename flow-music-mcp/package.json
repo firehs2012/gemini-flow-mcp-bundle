@@ -1,0 +1,17 @@
+{
+  "name": "flow-music-mcp",
+  "version": "1.0.0",
+  "description": "Local stdio MCP server connecting Antigravity to logged-in Chrome Google Flow Music (flowmusic.app) over loopback CDP.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "flow-music-mcp": "./src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
